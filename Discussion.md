@@ -7,13 +7,11 @@
 - integration with animate
 - security?
 
-## current derived trace
+## current derived trace (implicit transforms)
 
-### boxplot
-
-### histogram
-
-### stack
+- boxplot
+- histogram
+- stack
 
 ## layouts
 
