@@ -22,3 +22,7 @@
 ## filters
 
 ## categorical??
+
+## ideas from ggplot2/grammar of graphics
+
+## ideas from vega
