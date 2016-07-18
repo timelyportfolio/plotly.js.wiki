@@ -1,1 +1,1 @@
-Welcome to the plotly.js wiki!
+[discussion](https://github.com/timelyportfolio/plotly.js/wiki/Discussion)
