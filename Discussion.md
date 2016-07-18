@@ -13,6 +13,8 @@
 - histogram
 - stack
 
+## fit
+
 ## layouts
 
 ## expressions
