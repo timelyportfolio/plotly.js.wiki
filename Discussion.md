@@ -26,3 +26,5 @@
 ## ideas from ggplot2/grammar of graphics
 
 ## ideas from vega
+
+built the `0.2` for testing and experimentation at https://github.com/timelyportfolio/vega-dataflow
