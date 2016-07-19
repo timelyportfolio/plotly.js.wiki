@@ -28,3 +28,15 @@
 ## ideas from vega
 
 built the `0.2` for testing and experimentation at https://github.com/timelyportfolio/vega-dataflow
+
+<table>
+<thead>
+<tr>
+<th>Data</th>
+<th>Encode</th>
+<th>Geo</th>
+<th>Hierarchy</th>
+<th>Layout</th>
+</tr>
+</thead>
+</table>
