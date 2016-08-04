@@ -40,3 +40,7 @@ built the `0.2` for testing and experimentation at https://github.com/timelyport
 </tr>
 </thead>
 </table>
+
+## linq
+
+LINQ is a little old new but offers a rich set of potential transforms.  See this [list of operations](https://msdn.microsoft.com/en-us/library/mt692890.aspx).
